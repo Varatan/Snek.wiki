@@ -5,3 +5,5 @@ Po włączeniu gry snek rozpoczyna pełzać. Przy użyciu strzałek poruszaj sne
 Zbieraj punkty, pijąc ‘złoty napój studenckich bogów’. Aby wypić napój, musisz wejść na niego głową sneka. Uwaga! Przy zbieraniu punktów, snek wydłuża swój ogon.
 ## Koniec gry 
 Gra kończy się, gdy snek uderzy głową o ścianę lub własny ogon – wtedy zaczyna swoją wędrówkę od początkowej długości.
+## Instalacja
+Pobierz repo odpal .exe :)
